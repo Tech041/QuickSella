@@ -1,16 +1,16 @@
-# PharmaFlow
+# QuickSella
 
-PharmaFlow is a web-based pharmacy management system for organizing day-to-day operations in one place. It provides tools for medicine and inventory management, sales, purchasing, suppliers, expenses, reporting, and pharmacy settings.
+QuickSella is a web-based sales management system for organizing day-to-day operations in one place. It provides tools for product and inventory management, sales, purchasing, suppliers, expenses, reporting, and organization settings.
 
 ## Features
 
-- **Dashboard** — overview of pharmacy activity and key metrics.
+- **Dashboard** — overview of product activity and key metrics.
 - **Medicines and inventory** — maintain product records, adjust stock, and review inventory and expiry information.
 - **Sales** — record sales, track payments, and manage outstanding balances.
 - **Purchases and suppliers** — manage supplier records and purchase history.
 - **Customers** — access customer records.
 - **Expenses and reports** — record business expenses and review operational reports.
-- **Pharmacy settings** — save pharmacy name, phone number, and address to the backend.
+- **Pharmacy settings** — save product name, phone number, and address to the backend.
 - **Administration** — manage manager accounts and update administrator login credentials.
 - **Authentication and roles** — separate administrator and manager access, with protected application routes.
 
@@ -41,7 +41,7 @@ Create `backend/.env` with your local MongoDB connection string and a private JW
 ```dotenv
 PORT=5000
 CLIENT_URL=http://127.0.0.1:5173
-MONGO_URI=mongodb://127.0.0.1:27017/pharmaflow
+MONGO_URI=mongodb://127.0.0.1:27017/
 JWT_SECRET=replace-with-a-long-random-secret
 ```
 
@@ -76,7 +76,7 @@ Start the frontend:
 npm run dev
 ```
 
-Open the local URL printed by Vite (by default, `http://127.0.0.1:5173`). Sign in with an existing administrator or manager account.
+Open the local URL printed by Vite (by default, `http://127.0.0.1:3000`). Sign in with an existing administrator or manager account.
 
 ## Production builds
 
@@ -102,27 +102,27 @@ Set production environment variables for both applications before deployment. Co
 
 All application endpoints are under `/api`. Most pharmacy data routes require an authenticated administrator or manager.
 
-| Route | Purpose |
-| --- | --- |
-| `/auth` | Login, session refresh/logout, and account administration |
-| `/products` | Medicine records, stock adjustments, inventory metrics, and expiry data |
-| `/sales` | Sales, payments, and sale records |
-| `/suppliers` | Supplier records |
-| `/purchases` | Purchase records and payment status |
-| `/expenses` | Pharmacy expense records |
-| `/reports` | Pharmacy reports |
-| `/settings` | Read and update pharmacy contact details |
+| Route        | Purpose                                                                |
+| ------------ | ---------------------------------------------------------------------- |
+| `/auth`      | Login, session refresh/logout, and account administration              |
+| `/products`  | product records, stock adjustments, inventory metrics, and expiry data |
+| `/sales`     | Sales, payments, and sale records                                      |
+| `/suppliers` | Supplier records                                                       |
+| `/purchases` | Purchase records and payment status                                    |
+| `/expenses`  | Pharmacy expense records                                               |
+| `/reports`   | Pharmacy reports                                                       |
+| `/settings`  | Read and update pharmacy contact details                               |
 
 ## Useful commands
 
-| Directory | Command | Description |
-| --- | --- | --- |
-| `frontend` | `npm run dev` | Start the Vite development server |
-| `frontend` | `npm run build` | Create the production frontend build |
-| `frontend` | `npm run lint` | Run ESLint |
-| `backend` | `npm run server` | Start the backend with file watching |
-| `backend` | `npm run build` | Compile the TypeScript backend |
-| `backend` | `npm start` | Run the compiled backend |
+| Directory  | Command          | Description                          |
+| ---------- | ---------------- | ------------------------------------ |
+| `frontend` | `npm run dev`    | Start the Vite development server    |
+| `frontend` | `npm run build`  | Create the production frontend build |
+| `frontend` | `npm run lint`   | Run ESLint                           |
+| `backend`  | `npm run server` | Start the backend with file watching |
+| `backend`  | `npm run build`  | Compile the TypeScript backend       |
+| `backend`  | `npm start`      | Run the compiled backend             |
 
 ## Project layout
 
