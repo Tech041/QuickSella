@@ -3,6 +3,7 @@ import { useAuthStore } from "../store/useAuthStore";
 
 const menuItems = [
   { name: "Dashboard", path: "/dashboard" },
+  { name: "Administration", path: "/administration" },
   { name: "Medicines", path: "/medicines" },
   { name: "Inventory", path: "/inventory" },
   { name: "Sales", path: "/sales" },
@@ -24,6 +25,7 @@ function Sidebar() {
     "/purchase-records",
     "/expenses",
     "/suppliers",
+    "/administration",
   ];
 
   return (
